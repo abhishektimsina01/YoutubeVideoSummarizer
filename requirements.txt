@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-ollama
+pypdf
+faiss-cpu
+chromadb
+youtube-transcript-api
+langchain-nomic
+python-dotenv
+numpy
+scikit-learn
+tiktoken
+transformers
+groq
